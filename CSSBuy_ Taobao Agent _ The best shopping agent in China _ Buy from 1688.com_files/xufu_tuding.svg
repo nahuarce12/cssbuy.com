@@ -1,0 +1,10 @@
+<svg id="组件_35_1" data-name="组件 35 – 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="30" height="30" viewBox="0 0 30 30">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="矩形_2710" data-name="矩形 2710" width="30" height="30" transform="translate(-15320 -8915)" fill="#ccc"/>
+    </clipPath>
+  </defs>
+  <g id="蒙版组_14" data-name="蒙版组 14" transform="translate(15320 8915)" clip-path="url(#clip-path)">
+    <path id="icons8-pin" d="M16.153,5a2.068,2.068,0,0,1,1.509.61l4.373,4.373a2.084,2.084,0,0,1-.441,3.284L16.9,15.948l-1.761,4.4a.7.7,0,0,1-.506.424.688.688,0,0,1-.141.015.7.7,0,0,1-.493-.2l-2.979-2.98L6.187,22.442a.7.7,0,1,1-.985-.985l4.837-4.837L7.06,13.641A.7.7,0,0,1,7.294,12.5l4.4-1.761,2.679-4.69A2.072,2.072,0,0,1,15.91,5.018,2.124,2.124,0,0,1,16.153,5Z" transform="translate(-15318.821 -8913.822)" fill="#ccc"/>
+  </g>
+</svg>

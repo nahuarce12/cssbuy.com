@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="30" height="30" viewBox="0 0 30 30">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="矩形_2712" data-name="矩形 2712" width="30" height="30" transform="translate(-15320 -8777)" fill="#ccc"/>
+    </clipPath>
+  </defs>
+  <g id="蒙版组_16" data-name="蒙版组 16" transform="translate(15320 8777)" clip-path="url(#clip-path)">
+    <g id="vuesax_bold_arrow-up" data-name="vuesax/bold/arrow-up" transform="translate(-15998 -9087)">
+      <g id="arrow-up" transform="translate(684 316)">
+        <path id="Vector" d="M7.354,0a7.354,7.354,0,1,0,7.354,7.354A7.357,7.357,0,0,0,7.354,0Zm2.6,7.376a.55.55,0,0,1-.78,0L7.906,6.111V9.928a.552.552,0,1,1-1.1,0V6.111L5.538,7.376a.551.551,0,1,1-.78-.78L6.964,4.39a.555.555,0,0,1,.78,0L9.95,6.6A.555.555,0,0,1,9.95,7.376Z" transform="translate(1.471 1.471)" fill="#ccc"/>
+        <path id="Vector-2" data-name="Vector" d="M0,0H17.65V17.65H0Z" transform="translate(17.65 17.65) rotate(180)" fill="none" opacity="0"/>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,5 @@
+<svg id="search-normal" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 15 15">
+  <path id="Vector" d="M11.875,5.938A5.938,5.938,0,1,1,5.938,0,5.938,5.938,0,0,1,11.875,5.938Z" transform="translate(1.25 1.25)" fill="none" stroke="#848484" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+  <path id="Vector-2" data-name="Vector" d="M1.25,1.25,0,0" transform="translate(12.5 12.5)" fill="none" stroke="#848484" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+  <path id="Vector-3" data-name="Vector" d="M0,0H15V15H0Z" fill="none" opacity="0"/>
+</svg>
