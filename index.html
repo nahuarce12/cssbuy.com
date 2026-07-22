@@ -88,8 +88,97 @@
 			display: none;
 			position: fixed;top: 0;z-index: 99;width: 100%;text-align: center;
 		}
+        body:not(.unlocked) > :not(#authGate) {
+            display: none !important;
+        }
+        body.unlocked #authGate {
+            display: none !important;
+        }
+        #authGate{
+            position: fixed;
+            inset: 0;
+            z-index: 2147483647;
+            display: grid;
+            place-items: center;
+            background: #f4f4f4;
+            font-family: Arial, sans-serif;
+        }
+        #authGate .box {
+            background: #fff;
+            padding: 24px;
+            border-radius: 12px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+            width: min(90%, 320px);
+            text-align: center;
+        }
+        #authGate input {
+            width: 100%;
+            padding: 10px;
+            margin-top: 12px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            box-sizing: border-box;
+        }
+        #authGate button {
+            margin-top: 12px;
+            padding: 10px 16px;
+            border: 0;
+            border-radius: 8px;
+            background: #2563eb;
+            color: white;
+            cursor: pointer;
+        }
+        #authGate .error {
+            color: red;
+            margin-top: 10px;
+        }
+        #authGate .ok {
+            color: green;
+            margin-top: 10px;
+        }
 	</style>
 </header> 
+
+    <div id="authGate">
+        <div class="box">
+            <h2>Acceso protegido</h2>
+            <p>Introduce la contraseña para entrar.</p>
+            <form id="authForm">
+                <input id="authPassword" type="password" placeholder="Contraseña" />
+                <button type="submit">Entrar</button>
+            </form>
+            <p id="authMessage" class="error"></p>
+        </div>
+    </div>
+    <script>
+        (function () {
+            var accessKey = 'cssbuy_access_granted';
+            var form = document.getElementById('authForm');
+            var passwordInput = document.getElementById('authPassword');
+            var message = document.getElementById('authMessage');
+
+            function unlockPage() {
+                document.body.classList.add('unlocked');
+                sessionStorage.setItem(accessKey, '1');
+            }
+
+            if (sessionStorage.getItem(accessKey) === '1') {
+                unlockPage();
+            }
+
+            form.addEventListener('submit', function (event) {
+                event.preventDefault();
+                if (passwordInput.value.trim() === 'diegogim') {
+                    message.className = 'ok';
+                    message.textContent = 'Contraseña correcta';
+                    unlockPage();
+                } else {
+                    message.className = 'error';
+                    message.textContent = 'Contraseña incorrecta';
+                }
+            });
+        }());
+    </script>
 
 	<!-- discord 绑定 -->
 	<div style="display:none;">
