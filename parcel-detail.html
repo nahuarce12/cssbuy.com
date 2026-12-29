@@ -229,6 +229,28 @@
     "./assets/parcel-detail/O1CN01Ojqi0M1NpYJsmNfXI_!!2218589811619-0-cib.jpg", // Mixed Emotion T-shirt
   ];
 
+  // Edit parcel weights, fees, discounts, and total here.
+  // Repeated labels use `occurrence`: 0 is the first matching row, 1 the second.
+  const manualParcelDetailsCosts = [
+    { label: "Parcel Weight", value: "5.00kg" },
+    { label: "Product weight", value: "4.81kg" },
+    { label: "Add Bubble Wrap", occurrence: 0, value: "100g" },
+    { label: "Package Rehearsal Service", value: "$0" },
+    { label: "Service Fee", value: "$4.71" },
+    { label: "Shipping Fee", value: "$71.31" },
+    { label: "Insurance Fee", value: "$0" },
+    { label: "Duty", value: "$0" },
+    { label: "ICMS", value: "$0" },
+    { label: "Value-Added Tax", value: "$0" },
+    { label: "Value-Added Service Fee", occurrence: 0, value: "$0.6" },
+    { label: "Add Bubble Wrap", occurrence: 1, value: "$0.6" },
+    { label: "Coupons", value: "$36.32" },
+    { label: "Value-Added Service Fee", occurrence: 1, value: "$0" },
+    { label: "Service Fee Coupon", value: "$0" },
+    { label: "Package Coupon", value: "$36.32" },
+    { label: "Total Price", value: "$40.30" },
+  ];
+
   const parcelProducts = Array.from(document.querySelectorAll(".shop_item"))
     .filter((product) => product.querySelector(".product_name_info"));
 
@@ -248,6 +270,35 @@
     const cnyPrice = product.querySelector(".price");
     if (usdPrice) usdPrice.textContent = `$${prices.usd}`;
     if (cnyPrice) cnyPrice.textContent = ` ￥${prices.cny}`;
+  });
+
+  manualParcelDetailsCosts.forEach(({ label, occurrence = 0, value }) => {
+    if (label === "Total Price") {
+      const total = document.querySelector(".total_count_value");
+      if (total) total.textContent = value;
+      return;
+    }
+
+    if (label === "Coupons") {
+      const couponTotal = document.querySelector(".discount_right");
+      if (couponTotal) couponTotal.textContent = value;
+      return;
+    }
+
+    if (label === "Package Coupon") {
+      const coupon = Array.from(document.querySelectorAll(".pack_box"))
+        .find((row) => row.querySelector(".pack_label")?.textContent.trim() === label);
+      if (coupon) {
+        const amount = coupon.querySelector(".pack_value");
+        if (amount) amount.textContent = value;
+      }
+      return;
+    }
+
+    const matchingRows = Array.from(document.querySelectorAll(".settlement_inner .pack_box"))
+      .filter((row) => row.querySelector(".pack_label")?.textContent.trim() === label);
+    const amount = matchingRows[occurrence]?.querySelector(".pack_value");
+    if (amount) amount.textContent = value;
   });
 </script>
 <script src="./assets/nav.js"></script>
