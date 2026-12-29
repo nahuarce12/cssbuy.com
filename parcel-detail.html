@@ -213,10 +213,34 @@
     { usd: "4.2", cny: "8" }, // Mixed Emotion T-shirt
   ];
 
+  // To change a product photo, copy the image into assets/parcel-detail/
+  // and replace its path below. Keep the entries in the same order as the products.
+  const manualProductImages = [
+    "./assets/parcel-detail/O1CN01McfhFs2ItbnZEfQ30_!!2213632049344-0-cib.jpg", // Summer shorts
+    "./assets/parcel-detail/O1CN01KsReEn1z4Kkks8Rrw_!!2216836756660-0-cib.jpg", // Fitness T-shirt
+    "./assets/parcel-detail/O1CN01MVkNjl20i0hq8gtPn_!!2217967166882-0-cib.jpg", // Cross bracelet
+    "./assets/parcel-detail/O1CN01697Fwn21P42bMQH0i_!!808386976.jpg", // Union Kingdom T-shirt
+    "./assets/parcel-detail/wdseller1845163825-66b0000001947ad988f20a2305d8_1179_1179.jpg", // NOCTA shoes
+    "./assets/parcel-detail/O1CN016J6gU61HVxgn0sKjr_!!2075710764.jpg", // Mixed Emotion hoodie
+    "./assets/parcel-detail/TB2Q5CyoQUmBKNjSZFOXXab2XXa_!!2472526130.jpg", // Gold teeth grillz
+    "./assets/parcel-detail/O1CN01sbHVjM1MAVD9DOZZE_!!2210803131394-0-cib.jpg", // Alcatraz tracksuit
+    "./assets/parcel-detail/O1CN01lZZwLE1Q5hOoRdmWL_!!2216752551925-0-cib.jpg", // Printed jeans
+    "./assets/parcel-detail/O1CN01fX0QFH1WIQ9faOKgs_!!2214363152765-0-cib.jpg", // Casablanca T-shirt
+    "./assets/parcel-detail/O1CN01Ojqi0M1NpYJsmNfXI_!!2218589811619-0-cib.jpg", // Mixed Emotion T-shirt
+  ];
+
   const parcelProducts = Array.from(document.querySelectorAll(".shop_item"))
     .filter((product) => product.querySelector(".product_name_info"));
 
   parcelProducts.forEach((product, index) => {
+    const imagePath = manualProductImages[index];
+    const productImage = product.querySelector(".product_img");
+    if (imagePath && productImage) {
+      productImage.src = imagePath;
+      productImage.dataset.src = imagePath;
+      productImage.setAttribute("lazy", "loaded");
+    }
+
     const prices = manualProductPrices[index];
     if (!prices) return;
 
