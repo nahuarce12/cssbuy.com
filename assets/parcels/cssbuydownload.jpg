@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html>
+
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <meta name="renderer" content="webkit">
+    <meta name="referrer" content="no-referrer">
+    <meta name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <link rel="icon" href="https://assets.cssbuy.com/icon/css_192.png">
+    <title>CSSBuy: Taobao Agent | The best shopping agent in China | Buy from
+      1688.com</title>
+    <!--[if lt IE 11]><script>window.location.href='/html/ie.html';</script><![endif]-->
+    <style>
+    html,
+    body,
+    #app {
+      height: 100%;
+      margin: 0px;
+      padding: 0px;
+    }
+
+    .chromeframe {
+      margin: 0.2em 0;
+      background: #ccc;
+      color: #000;
+      padding: 0.2em 0;
+    }
+
+ 
+    .app_content {
+      width: 100vw;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    body {
+      position: relative;
+    }
+
+
+
+
+.wrapper_grid {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  .loading_content {
+    width: 100px;
+    height: 100px;
+    transform: scale(0.5);
+  }
+}
+/* From Uiverse.io by arthur_6104 */
+/* From Uiverse.io by Nawsome */
+.wrapper_grid .loader {
+  position: absolute;
+  margin: auto;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  width: 6.25em;
+  height: 6.25em;
+  animation: rotate5123 2.4s linear infinite;
+}
+
+.wrapper_grid.white {
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: white;
+  animation: flash 2.4s linear infinite;
+  opacity: 0;
+}
+
+.wrapper_grid .dot {
+  position: absolute;
+  margin: auto;
+  width: 2.4em;
+  height: 2.4em;
+  border-radius: 100%;
+  transition: all 1s ease;
+}
+
+.wrapper_grid .dot:nth-child(2) {
+  top: 0;
+  bottom: 0;
+  left: 0;
+  background: #6CBC2A;
+  animation: dotsY 2.4s linear infinite;
+}
+
+.wrapper_grid .dot:nth-child(3) {
+  left: 0;
+  right: 0;
+  top: 0;
+  background: #6CBC2A;
+  animation: dotsX 2.4s linear infinite;
+}
+
+.wrapper_grid .dot:nth-child(4) {
+  top: 0;
+  bottom: 0;
+  right: 0;
+  background: #6CBC2A;
+  animation: dotsY 2.4s linear infinite;
+}
+
+.wrapper_grid .dot:nth-child(5) {
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: #6CBC2A;
+  animation: dotsX 2.4s linear infinite;
+}
+
+@keyframes rotate5123 {
+  0% {
+    transform: rotate(0);
+  }
+
+  10% {
+    width: 6.25em;
+    height: 6.25em;
+  }
+
+  66% {
+    width: 2.4em;
+    height: 2.4em;
+  }
+
+  100% {
+    transform: rotate(360deg);
+    width: 6.25em;
+    height: 6.25em;
+  }
+}
+
+@keyframes dotsY {
+  66% {
+    opacity: 0.1;
+    width: 2.4em;
+  }
+
+  77% {
+    opacity: 1;
+    width: 0;
+  }
+}
+
+@keyframes dotsX {
+  66% {
+    opacity: 0.1;
+    height: 2.4em;
+  }
+
+  77% {
+    opacity: 1;
+    height: 0;
+  }
+}
+
+@keyframes flash {
+  33% {
+    opacity: 0;
+    border-radius: 0%;
+  }
+
+  55% {
+    opacity: 0.6;
+    border-radius: 100%;
+  }
+
+  66% {
+    opacity: 0;
+  }
+}
+.wrapper_grid .loading_text{
+  font-weight: 400;
+  font-size: 16px;
+  color: #262626;
+  text-align: left;
+}
+#xhl-launch-button-div{
+  display: none !important;
+}
+  </style>
+    <script type="80377283ec3585f7fb33992f-module" crossorigin src="https://assets.cssbuy.com/static/index-9_UljmAz.js"></script>
+    <link rel="modulepreload" crossorigin href="https://assets.cssbuy.com/static/vue-vendor-IuKYZ430.js">
+    <link rel="modulepreload" crossorigin href="https://assets.cssbuy.com/static/element-plus-C3cjYjsD.js">
+    <link rel="stylesheet" crossorigin href="https://assets.cssbuy.com/static/index-CIw23wJL.css">
+  </head>
+
+  <body>
+    <div id="app">
+      <div class="app_content">
+        <div class="wrapper_grid">
+          <div class="loading_content">
+            <!-- From Uiverse.io by Nawsome -->
+            <figure class="loader">
+              <div class="dot white"></div>
+              <div class="dot"></div>
+              <div class="dot"></div>
+              <div class="dot"></div>
+              <div class="dot"></div>
+            </figure>
+          </div>
+          <!-- <span class="loading_text">loading</span> -->
+        </div>
+      </div>
+
+    </div>
+    <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer type="80377283ec3585f7fb33992f-text/javascript"></script>
+
+    <script type="80377283ec3585f7fb33992f-text/javascript">
+        
+              // 提取哈希值
+              function extractHash(url) {
+               const hash=url?.match(/index-([a-zA-Z0-9]{8})\.(js|css)/)
+               return hash?hash[0]:''
+              }
+             window.addEventListener('error',(target)=>{
+              const targeType=target.target
+  
+              if (targeType?.tagName) {
+                const resourceUrl = targeType.src || targeType.href;
+                if(['SCRIPT','LINK'].includes(targeType.tagName)){
+                  const isReload=extractHash(resourceUrl)
+                  if(isReload)  console.log(resourceUrl,'检测到错误,可能是版本更新，代码重新部署=======')
+                }
+              }
+       
+      },true)
+//     if(!window._XHL){
+//     (function (x, h, l, j, s) {
+//         x[j] = x[j] || function () {
+//             (x[j].a = x[j].a || []).push(arguments)
+//         };
+//         s = h.createElement(l);
+//         z = h.getElementsByTagName(l)[0];
+//         s.async = true;
+//         s.charset = 'UTF-8';
+//         s.src = 'https://libtx.leadscloud.com/xhltrackingwithchat.js';
+//         z.parentNode.insertBefore(s, z);
+//     })(window, document, 'script', '_XHL');
+//     _XHL("entID", 201170)
+// }
+</script>
+    <script type="80377283ec3585f7fb33992f-text/javascript">
+     var _echatServer = ['e.echatsoft.com'];
+     window._echat=null
+     window._join_name_used='_echat'
+     const func=function(){
+      if(!_echat)return 
+      (_echat.q=_echat?.q||[]).push(arguments)
+     }
+    window._echat=window._echat||func;
+    _echat.l=+new Date;
+    _echat('initParam', { companyId: 521933, routeEntranceId: '342',defaultLan:'en'});
+    (function () {
+        var echat = document.createElement('script');
+        echat.type = 'text/javascript';
+        echat.async = true;
+        echat.id = 'echatmodulejs';
+        echat.setAttribute('charset','UTF-8');
+        echat.src = ('https:' == document.location.protocol ? 'https://' : 'http://') + 'www.echatsoft.com/visitor/echat.js';
+        var s = document.getElementsByTagName('script')[0];
+        s.parentNode.insertBefore(echat, s);
+    })();
+</script>
+  <script src="/cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js" data-cf-settings="80377283ec3585f7fb33992f-|49" defer></script></body>
+
+</html>

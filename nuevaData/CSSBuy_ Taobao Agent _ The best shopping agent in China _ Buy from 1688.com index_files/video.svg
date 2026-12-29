@@ -1,0 +1,30 @@
+<svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Frame 4636">
+<rect width="28" height="28" rx="14" fill="url(#paint0_linear_2011_9518)" style=""/>
+<g id="Polygon 3" filter="url(#filter0_di_2011_9518)">
+<path d="M18.674 12.181C20.074 12.9893 20.074 15.01 18.674 15.8183L13.2381 18.9567C11.8381 19.765 10.0881 18.7547 10.0881 17.1381L10.0881 10.8613C10.0881 9.24471 11.8381 8.23435 13.2381 9.04264L18.674 12.181Z" fill="white" style="fill:white;fill-opacity:1;"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_di_2011_9518" x="7.98813" y="6.6583" width="13.8357" height="14.6829" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="1.05"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.249399 0 0 0 0 0.551701 0 0 0 0 0 0 0 0 1 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_2011_9518"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_2011_9518" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="0.5"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.533443 0 0 0 0 0.778696 0 0 0 0 0.0042117 0 0 0 1 0"/>
+<feBlend mode="normal" in2="shape" result="effect2_innerShadow_2011_9518"/>
+</filter>
+<linearGradient id="paint0_linear_2011_9518" x1="2.06781" y1="9.74107" x2="25.5138" y2="19.2729" gradientUnits="userSpaceOnUse">
+<stop stop-color="#91D30D" style="stop-color:#91D30D;stop-color:color(display-p3 0.5682 0.8267 0.0513);stop-opacity:1;"/>
+<stop offset="1" stop-color="#6CBC2A" style="stop-color:#6CBC2A;stop-color:color(display-p3 0.4235 0.7373 0.1647);stop-opacity:1;"/>
+</linearGradient>
+</defs>
+</svg>

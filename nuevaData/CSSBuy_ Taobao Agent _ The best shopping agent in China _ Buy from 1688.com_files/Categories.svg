@@ -1,0 +1,18 @@
+<svg width="13" height="14" viewBox="0 0 13 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 2918">
+<g id="Rectangle 1724">
+<mask id="path-1-inside-1_1874_3512" fill="white">
+<path d="M0 2.60857C0 1.16789 1.1679 0 2.60857 0H3.58717C5.02784 0 6.19574 1.1679 6.19574 2.60857V5.76104C6.19574 6.00115 6.00109 6.1958 5.76098 6.1958H2.60857C1.1679 6.1958 0 5.0279 0 3.58723V2.60857Z"/>
+</mask>
+<path d="M0 2.60857C0 1.16789 1.1679 0 2.60857 0H3.58717C5.02784 0 6.19574 1.1679 6.19574 2.60857V5.76104C6.19574 6.00115 6.00109 6.1958 5.76098 6.1958H2.60857C1.1679 6.1958 0 5.0279 0 3.58723V2.60857Z" stroke="white" stroke-opacity="0.65" style="stroke:white;stroke-opacity:0.65;" stroke-width="2" mask="url(#path-1-inside-1_1874_3512)"/>
+</g>
+<rect id="Rectangle 1725" x="7.3042" y="0.500257" width="5.19574" height="5.1958" rx="2.10857" stroke="white" stroke-opacity="0.65" style="stroke:white;stroke-opacity:0.65;"/>
+<rect id="Rectangle 1726" x="0.5" y="7.42438" width="5.19574" height="5.1958" rx="2.10857" stroke="white" stroke-opacity="0.65" style="stroke:white;stroke-opacity:0.65;"/>
+<g id="Rectangle 1727">
+<mask id="path-4-inside-2_1874_3512" fill="white">
+<path d="M6.8042 7.35914C6.8042 7.11903 6.99885 6.92438 7.23896 6.92438H10.3914C11.832 6.92438 12.9999 8.09228 12.9999 9.53295V10.5116C12.9999 11.9523 11.832 13.1202 10.3914 13.1202H9.41277C7.97209 13.1202 6.8042 11.9523 6.8042 10.5116V7.35914Z"/>
+</mask>
+<path d="M6.8042 7.35914C6.8042 7.11903 6.99885 6.92438 7.23896 6.92438H10.3914C11.832 6.92438 12.9999 8.09228 12.9999 9.53295V10.5116C12.9999 11.9523 11.832 13.1202 10.3914 13.1202H9.41277C7.97209 13.1202 6.8042 11.9523 6.8042 10.5116V7.35914Z" stroke="white" stroke-opacity="0.65" style="stroke:white;stroke-opacity:0.65;" stroke-width="2" mask="url(#path-4-inside-2_1874_3512)"/>
+</g>
+</g>
+</svg>

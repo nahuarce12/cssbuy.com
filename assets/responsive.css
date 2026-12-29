@@ -1,0 +1,907 @@
+/* Responsive layout & visual overlap fixes for all 3 pages */
+:root,
+html,
+html.light {
+  --wd: min(1320px, calc(100% - 40px)) !important;
+}
+
+html,
+body {
+  max-width: 100vw !important;
+  overflow-x: clip !important;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* ---------- Header ---------- */
+.page_title {
+  width: 100% !important;
+  max-width: 100vw !important;
+}
+
+.page_title .title {
+  width: var(--wd) !important;
+  max-width: 100% !important;
+  gap: 12px !important;
+  flex-wrap: nowrap !important;
+}
+
+.page_title .title .title_left {
+  flex: 0 0 auto !important;
+  min-width: 0 !important;
+  width: auto !important;
+  margin-top: 0 !important;
+}
+
+.page_title .title .title_center,
+.page_title .title .search_box,
+.page_title .title .input_search {
+  min-width: 0 !important;
+  flex: 1 1 auto !important;
+  max-width: 560px !important;
+}
+
+.page_title .title .title_right {
+  flex: 0 0 auto !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  white-space: nowrap !important;
+}
+
+.page_title .select {
+  width: var(--wd) !important;
+  max-width: 100% !important;
+  min-height: 0 !important;
+  padding: 8px 0 !important;
+  flex-wrap: wrap !important;
+  gap: 12px !important;
+}
+
+.page_title .select .select_left,
+.page_title .select .nav_list {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  gap: 10px 18px !important;
+}
+
+/* Search input placeholder clearance so it doesn't collide with the green button */
+.page_title input {
+  padding-right: 52px !important;
+  min-width: 0 !important;
+  text-overflow: ellipsis !important;
+}
+
+/* Floating roulette icon: keep out of text flow */
+[data-v-048d5883] {
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+div:has(> img.reward_img) {
+  left: 14px !important;
+  top: auto !important;
+  bottom: 24px !important;
+  width: 84px !important;
+  height: 84px !important;
+  z-index: 40 !important;
+}
+
+img.reward_img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: contain !important;
+}
+
+/* ---------- Home page fixes ---------- */
+.cssbuy-video-placeholder {
+  width: 100%;
+  height: 100%;
+  min-height: 260px;
+  border-radius: 16px;
+  background: radial-gradient(circle at 20% 20%, rgba(108, 188, 42, 0.28), transparent 55%),
+    radial-gradient(circle at 80% 80%, rgba(34, 197, 94, 0.16), transparent 55%),
+    linear-gradient(135deg, #0b1c12 0%, #0f2919 50%, #0a1410 100%);
+  border: 1px solid rgba(108, 188, 42, 0.35);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 28px;
+  text-align: center;
+  color: #e5f5dc;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.32);
+}
+
+.cssbuy-video-placeholder .vp-badge {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: rgba(108, 188, 42, 0.22);
+  border: 1.5px solid #6cbc2a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cssbuy-video-placeholder .vp-badge svg {
+  width: 24px;
+  height: 24px;
+  fill: #a3e635;
+  margin-left: 3px;
+}
+
+.cssbuy-video-placeholder .vp-title {
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+.cssbuy-video-placeholder .vp-sub {
+  font-size: 13px;
+  opacity: 0.78;
+  max-width: 260px;
+}
+
+/* Home Trustpilot / About us overlap protection */
+.world .world_content,
+.service_card,
+.download_app .app_info,
+.question,
+.product,
+.voice_banner,
+.national_content .national {
+  width: var(--wd) !important;
+  max-width: 100% !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+.world {
+  height: auto !important;
+  min-height: 420px !important;
+  overflow: hidden !important;
+  padding: 40px 0 !important;
+}
+
+.world .world_content {
+  position: relative !important;
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  gap: 28px !important;
+  height: auto !important;
+}
+
+/* ---------- Parcels page fixes ---------- */
+.menu .menu_content {
+  width: var(--wd) !important;
+  max-width: 100% !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  display: flex !important;
+  align-items: flex-start !important;
+  gap: 20px !important;
+}
+
+.left_menu_box {
+  flex: 0 0 232px !important;
+  width: 232px !important;
+  min-width: 220px !important;
+}
+
+.left_menu {
+  width: 100% !important;
+  min-width: 0 !important;
+}
+
+.right_content {
+  flex: 1 1 auto !important;
+  width: auto !important;
+  min-width: 0 !important;
+  margin-left: 0 !important;
+}
+
+/* Prevent horizontal clipping on tabs */
+.el-tabs__nav-wrap,
+.el-tabs__nav-scroll {
+  overflow-x: auto !important;
+  scrollbar-width: none;
+}
+
+.el-tabs__nav-wrap::-webkit-scrollbar,
+.el-tabs__nav-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+/* Fix route_line_info click overlap on CP558437270CN */
+.route_line_info[data-v-169c83e0] {
+  height: auto !important;
+  min-height: 36px !important;
+  padding: 6px 10px !important;
+  gap: 10px !important;
+  flex-wrap: wrap !important;
+}
+
+.route_left[data-v-169c83e0] {
+  flex: 1 1 auto !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  flex-wrap: wrap !important;
+  gap: 6px !important;
+}
+
+.route_right[data-v-169c83e0] {
+  flex: 0 0 auto !important;
+  margin-left: auto !important;
+  pointer-events: auto !important;
+}
+
+.trackingNumber {
+  position: relative !important;
+  z-index: 3 !important;
+  cursor: pointer !important;
+}
+
+/* Parcel card action area */
+.package_img {
+  flex-wrap: wrap !important;
+  gap: 12px !important;
+}
+
+/* ---------- Footer ---------- */
+footer,
+.footer,
+.footer_content,
+.footer_box {
+  max-width: 100% !important;
+  overflow: hidden !important;
+}
+
+.footer_content {
+  width: var(--wd) !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: 24px !important;
+}
+
+/* ---------- Custom dropdown menus (User avatar & Parcel ⋮) ---------- */
+.cssbuy-clone-dropdown {
+  position: fixed;
+  background: #ffffff;
+  color: #1f2937;
+  border-radius: 16px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.14), 0 0 0 1px rgba(0, 0, 0, 0.05);
+  padding: 8px 0;
+  min-width: 190px;
+  z-index: 100000;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  display: none;
+}
+
+.cssbuy-clone-dropdown.open {
+  display: block;
+}
+
+.cssbuy-clone-dropdown a,
+.cssbuy-clone-dropdown button {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding: 10px 20px;
+  border: 0;
+  background: transparent;
+  color: #374151;
+  font-size: 14px;
+  font-weight: 500;
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.cssbuy-clone-dropdown a:hover,
+.cssbuy-clone-dropdown button:hover {
+  background: #f3f9ee;
+  color: #5aa322;
+}
+
+.cssbuy-clone-dropdown .dd-active {
+  color: #5aa322;
+  font-weight: 600;
+}
+
+.cssbuy-parcel-more-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  border: 0;
+  background: transparent;
+  color: #4b5563;
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+  margin-left: 4px;
+  transition: background 0.15s ease;
+}
+
+.cssbuy-parcel-more-btn:hover {
+  background: #f3f4f6;
+}
+
+/* ---------- Responsive breakpoints ---------- */
+@media (max-width: 1200px) {
+  :root,
+  html,
+  html.light {
+    --wd: calc(100% - 28px) !important;
+  }
+
+  div:has(> img.reward_img) {
+    display: none !important;
+  }
+}
+
+@media (max-width: 1024px) {
+  .page_title .title {
+    flex-wrap: wrap !important;
+    height: auto !important;
+    padding-top: 10px !important;
+    padding-bottom: 8px !important;
+  }
+
+  .page_title .title .title_center,
+  .page_title .title .search_box {
+    order: 3;
+    flex: 1 1 100% !important;
+    max-width: 100% !important;
+  }
+
+  .menu .menu_content {
+    flex-direction: column !important;
+  }
+
+  .left_menu_box {
+    width: 100% !important;
+    flex: 0 0 auto !important;
+    min-width: 0 !important;
+  }
+
+  .left_menu {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    min-height: 0 !important;
+    padding: 8px !important;
+    gap: 6px !important;
+  }
+
+  .right_content {
+    width: 100% !important;
+  }
+}
+
+@media (max-width: 768px) {
+  :root,
+  html,
+  html.light {
+    --wd: calc(100% - 20px) !important;
+  }
+
+  .page_title .title .title_left .text1 {
+    display: none !important;
+  }
+
+  .page_title .title .title_right {
+    gap: 6px !important;
+    font-size: 12px !important;
+  }
+
+  .page_title .select {
+    display: none !important;
+  }
+
+  /* Hero stacking on mobile */
+  .step_line {
+    width: 100% !important;
+    overflow-x: auto !important;
+  }
+
+  .service_card {
+    flex-direction: column !important;
+  }
+
+  .product {
+    flex-direction: column !important;
+  }
+
+  /* Parcel detail cards on mobile */
+  .route_line_info[data-v-caf3b6e6] {
+    width: 100% !important;
+  }
+
+  /* Home hero stacking cleanly on tablet/mobile */
+  .banner,
+  .banner_content,
+  [data-v-7e5570f7] .banner_info {
+    display: flex !important;
+    flex-direction: column !important;
+    height: auto !important;
+    min-height: 0 !important;
+    gap: 20px !important;
+  }
+
+  .banner_left,
+  .banner_right,
+  .video_info {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    position: relative !important;
+  }
+
+  .cssbuy-video-placeholder {
+    min-height: 200px !important;
+  }
+
+  /* Parcels tabs + cards on narrow screens */
+  .el-tabs__header,
+  .el-tabs__nav-wrap {
+    width: 100% !important;
+    max-width: 100% !important;
+    overflow-x: auto !important;
+  }
+
+  .product_line,
+  .product_line > div {
+    flex-wrap: wrap !important;
+    gap: 10px !important;
+  }
+
+  .package_img {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+  }
+
+  /* Parcel detail: stack columns & prevent text overlaps */
+  .parcel_detail,
+  .detail_box_info,
+  .update_content {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    gap: 14px !important;
+  }
+
+  .address_top,
+  .address_left,
+  .address_right,
+  .line_row,
+  .route_line {
+    flex-wrap: wrap !important;
+    gap: 6px 10px !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    word-break: break-word !important;
+  }
+
+  .address_info,
+  .address,
+  .order_updates {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    overflow-wrap: anywhere !important;
+  }
+
+  /* ---------- Strict mobile fixes (<= 768px) ---------- */
+  /* Top fixed header: solid background & neat 2-row grid so nothing collides */
+  .page_title {
+    background: rgba(255, 255, 255, 0.98) !important;
+    backdrop-filter: blur(8px) !important;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06) !important;
+  }
+
+  /* Keep dark header legible on home hero */
+  .css_title .page_title,
+  .home .page_title,
+  .banner .page_title,
+  .page_title.dark_title {
+    background: rgba(7, 25, 16, 0.94) !important;
+    box-shadow: none !important;
+  }
+
+  .css_title .page_title a,
+  .css_title .page_title span {
+    color: #f3f4f6;
+  }
+
+  /* Hide home hero inline nav/logo overlap at 390px */
+  .voice_banner {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    height: auto !important;
+    min-height: 0 !important;
+    gap: 20px !important;
+    padding-top: 12px !important;
+  }
+
+  .voice_banner .banner_left,
+  .voice_banner .banner_right {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    position: relative !important;
+    left: auto !important;
+    right: auto !important;
+  }
+
+  /* Parcel detail: fix Box wrapping & Services overlap */
+  .packageing {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    gap: 6px !important;
+  }
+
+  .packageing .box {
+    white-space: nowrap !important;
+    flex-shrink: 0 !important;
+    min-width: fit-content !important;
+    padding: 2px 10px !important;
+  }
+
+  .detail_box_info .update_content .order_updates[data-v-16ddf259],
+  .order_updates {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    margin-right: 0 !important;
+    padding: 0 !important;
+    overflow: visible !important;
+  }
+
+  .detail_box_info .update_content .package_info_list[data-v-16ddf259] {
+    width: 100% !important;
+    height: auto !important;
+    margin-top: 20px !important;
+  }
+
+  .service_info[data-v-16ddf259] {
+    position: relative !important;
+    height: auto !important;
+    margin-bottom: 12px !important;
+  }
+
+  /* Keep header search input single-line and readable on mobile */
+  .page_title .title .search_box,
+  .page_title .title .input_search,
+  .page_title .search_content {
+    max-width: 100% !important;
+    overflow: hidden !important;
+  }
+
+  .page_title .search_text,
+  .page_title .title_center span,
+  .page_title input::placeholder {
+    white-space: nowrap !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+  }
+
+  /* Ensure home header text stays legible on dark background */
+  .css_title .page_title,
+  .css_title .page_title .select {
+    background: rgba(7, 25, 16, 0.94) !important;
+  }
+
+  .css_title .page_title .select span,
+  .css_title .page_title .select a,
+  .css_title .page_title .title span {
+    color: #f3f4f6 !important;
+  }
+
+  .detail_box_info > div,
+  .package_info_list[data-v-16ddf259] .shop_list {
+    height: auto !important;
+    position: relative !important;
+    overflow: visible !important;
+  }
+
+  /* Parcels card: keep Delivered / Track Shipment / Hide IDs inside 390px */
+  .product_btn,
+  .product_btn .btn_list,
+  .product_btn .btn_content {
+    position: static !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    display: flex !important;
+    flex-wrap: wrap !important;
+    gap: 8px !important;
+    justify-content: flex-start !important;
+  }
+
+  .product_btn .btn_normal {
+    flex: 1 1 120px !important;
+    max-width: 165px !important;
+    min-width: 0 !important;
+    width: auto !important;
+    text-align: center !important;
+  }
+
+  .product_line {
+    display: none !important;
+  }
+
+  .el-tabs__nav-wrap,
+  .el-tabs__nav-scroll {
+    scrollbar-width: none !important;
+    -ms-overflow-style: none !important;
+  }
+
+  .el-tabs__nav-wrap::-webkit-scrollbar,
+  .el-tabs__nav-scroll::-webkit-scrollbar {
+    display: none !important;
+  }
+
+  .page_title .title {
+    padding: 8px 0 10px !important;
+    gap: 8px !important;
+    align-items: center !important;
+  }
+
+  .page_title .title .title_left img {
+    height: 26px !important;
+    width: auto !important;
+  }
+
+  .page_title .title .title_center,
+  .page_title .title .search_box,
+  .page_title .title .input_search {
+    order: 3 !important;
+    flex: 1 1 100% !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  .page_title input {
+    width: 100% !important;
+    padding-right: 48px !important;
+    font-size: 13px !important;
+  }
+
+  /* Push page content below wrapped mobile fixed header */
+  .parcel_detail .parcel_content,
+  .menu {
+    padding-top: 120px !important;
+  }
+
+  /* Home hero spacing on mobile */
+  .banner_left .big_title,
+  .banner_left h1 {
+    font-size: 32px !important;
+    line-height: 1.15 !important;
+    height: auto !important;
+  }
+
+  .banner_left .sub_title,
+  .banner_left p {
+    font-size: 14px !important;
+    line-height: 1.45 !important;
+    margin-top: 12px !important;
+    position: static !important;
+  }
+
+  /* ---------- parcels.html mobile ---------- */
+  .order_content,
+  .order_tabs,
+  .tabs_info,
+  .data_list,
+  .shop_list,
+  .demo-tabs {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+  }
+
+  .tabs_info {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 10px !important;
+  }
+
+  .el-tabs__header,
+  .el-tabs__nav-wrap,
+  .el-tabs__nav-scroll {
+    width: 100% !important;
+    max-width: 100% !important;
+    overflow-x: auto !important;
+    -webkit-overflow-scrolling: touch !important;
+  }
+
+  .el-tabs__nav {
+    display: flex !important;
+    width: max-content !important;
+    flex-wrap: nowrap !important;
+  }
+
+  .el-tabs__item {
+    padding: 0 12px !important;
+    font-size: 13px !important;
+    flex: 0 0 auto !important;
+  }
+
+  .item_top {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    gap: 6px 8px !important;
+    height: auto !important;
+    padding: 10px 12px !important;
+  }
+
+  .item_top .date_time {
+    margin-left: 0 !important;
+    font-size: 12px !important;
+  }
+
+  .item_top .type_info {
+    margin-left: auto !important;
+  }
+
+  .package_img {
+    width: 100% !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 12px !important;
+  }
+
+  .product_btn,
+  .btn_list,
+  .btn_content {
+    width: 100% !important;
+    display: flex !important;
+    flex-wrap: wrap !important;
+    gap: 8px !important;
+    justify-content: flex-start !important;
+  }
+
+  .btn_normal {
+    margin-top: 0 !important;
+  }
+
+  .total_price {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: baseline !important;
+    gap: 6px !important;
+    text-align: left !important;
+  }
+
+  /* ---------- parcel-detail.html mobile ---------- */
+  .parcel_detail .parcel_content {
+    width: calc(100% - 20px) !important;
+    max-width: 100% !important;
+  }
+
+  .detail_info[data-v-16ddf259] {
+    height: auto !important;
+    min-height: 0 !important;
+    padding: 14px !important;
+    margin-top: 14px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 12px !important;
+  }
+
+  .detail_info .shop_left {
+    width: 100% !important;
+    flex-wrap: wrap !important;
+    gap: 10px !important;
+  }
+
+  .package_info {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    gap: 6px 8px !important;
+    width: 100% !important;
+    min-width: 0 !important;
+  }
+
+  .package_info .date_time {
+    margin: 0 !important;
+    font-size: 12px !important;
+  }
+
+  .package_info .type_info,
+  .package_info .state_card {
+    margin: 0 !important;
+  }
+
+  .detail_info .btn_list,
+  .detail_info .btn_content {
+    position: static !important;
+    width: 100% !important;
+    display: flex !important;
+    flex-wrap: wrap !important;
+    gap: 8px !important;
+  }
+
+  .service_info[data-v-16ddf259] {
+    width: 100% !important;
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    gap: 6px 8px !important;
+    padding: 10px !important;
+    margin-bottom: 12px !important;
+  }
+
+  .service_info_item {
+    white-space: nowrap !important;
+  }
+
+  .package_info_list[data-v-16ddf259] {
+    width: 100% !important;
+    height: auto !important;
+    min-width: 0 !important;
+    position: static !important;
+    margin-top: 8px !important;
+  }
+
+  .shop_list .top_title {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 8px !important;
+    margin-bottom: 10px !important;
+  }
+
+  .shop_item[data-v-fe203103] {
+    padding: 12px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 8px !important;
+  }
+
+  .check_order[data-v-fe203103],
+  .wid_800 .check_order[data-v-fe203103] {
+    position: static !important;
+    align-self: flex-end !important;
+    margin: 0 0 4px 0 !important;
+    display: inline-block !important;
+  }
+
+  .product_content[data-v-fe203103] {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 10px !important;
+  }
+
+  .product_content .product_left {
+    width: 100% !important;
+    min-width: 0 !important;
+  }
+
+  .weight_box {
+    flex-wrap: wrap !important;
+    gap: 6px !important;
+  }
+}
